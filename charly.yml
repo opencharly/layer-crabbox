@@ -56,7 +56,7 @@ layer-crabbox:
             # tag-on-merge tag for it yet.
             CRABBOX_COMMIT: "b7b5aaa312fdcd0711b4407935ce4d50117e8155"
         require:
-            - '@github.com/opencharly/layer-gh:v2026.272.0136'
+            - '@github.com/opencharly/layer-gh:v2026.328.0725'
             - '@github.com/opencharly/layer-ssh-client:v2026.272.0430'
             - '@github.com/opencharly/layer-golang:v2026.292.2324'
         package:
