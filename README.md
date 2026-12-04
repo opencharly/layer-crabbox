@@ -81,7 +81,7 @@ prerequisites, which a build container does not have. The repo's R10 bed
   `discover:` block, and the embedded `crabbox-skill:` skill entity.
 - `crabbox-containerd-config/charly.yml` — the containerd config candy.
 - `box/check-crabbox-cli/charly.yml` — the R10 witness.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
